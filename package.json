@@ -1,0 +1,11 @@
+{
+  "name": "vitaebot-n8n",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "n8n": "^1.60.0"
+  },
+  "scripts": {
+    "start": "n8n"
+  }
+}
